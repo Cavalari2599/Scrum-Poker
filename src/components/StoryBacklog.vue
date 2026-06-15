@@ -37,12 +37,14 @@ function submit() {
         class="field backlog__input"
         rows="2"
         maxlength="500"
-        placeholder="Escribe una historia por línea…&#10;Ej. Como usuario quiero iniciar sesión"
-        @keydown.enter.exact.prevent="submit"
+        placeholder="Una historia por línea…&#10;Ej. Como usuario quiero iniciar sesión"
+        @keydown.enter.ctrl.prevent="submit"
+        @keydown.enter.meta.prevent="submit"
       ></textarea>
       <button class="btn btn--primary backlog__btn" type="submit" :disabled="!draft.trim()">
         Agregar al backlog
       </button>
+      <p class="backlog__hint">Enter = nueva línea · Ctrl/⌘ + Enter = agregar</p>
     </form>
 
     <!-- Currently estimating -->
@@ -133,6 +135,13 @@ function submit() {
 
 .backlog__btn {
   width: 100%;
+}
+
+.backlog__hint {
+  margin: 0;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-align: center;
 }
 
 .backlog__group {
