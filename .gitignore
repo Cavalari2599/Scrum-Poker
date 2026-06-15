@@ -399,3 +399,20 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# ---- Vite / Node project (Scrum Poker) ----------------------------------
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Local env files (real Firebase keys live here, never commit)
+.env
+.env.*.local
+
+# Claude Code local preview/launch config
+.claude/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
