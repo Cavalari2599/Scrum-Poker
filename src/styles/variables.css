@@ -1,0 +1,57 @@
+/* Design tokens — single source of truth for colors, spacing and type. */
+:root {
+  /* Felt / table */
+  --felt-green: #0f5132;
+  --felt-green-dark: #0a3d26;
+  --felt-rail: #5a3a22;
+  --felt-rail-light: #7a5234;
+
+  /* Surfaces */
+  --bg: #11151c;
+  --bg-elevated: #1b212c;
+  --surface: #232b38;
+  --surface-2: #2c3543;
+  --border: #3a4456;
+
+  /* Text */
+  --text: #f3f5f8;
+  --text-muted: #9aa6b8;
+  --text-on-felt: #eaf3ee;
+
+  /* Accent */
+  --accent: #f4c34d;
+  --accent-dark: #d9a92f;
+  --accent-contrast: #1a1408;
+  --danger: #e5484d;
+  --success: #46c08a;
+
+  /* Card */
+  --card-bg: #fdfdfb;
+  --card-text: #1a1d24;
+  --card-back: linear-gradient(135deg, #b3263b 0%, #7c1428 100%);
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+
+  /* Radii & shadows */
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 6px 16px rgba(0, 0, 0, 0.4);
+
+  /* Type */
+  --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --font-display: 'Georgia', 'Times New Roman', serif;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --speed: 0.25s;
+}

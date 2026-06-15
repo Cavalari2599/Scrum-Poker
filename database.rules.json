@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "sessions": {
+      "$sid": {
+        ".read": true,
+        ".write": true,
+        "players": {
+          ".indexOn": ["joinedAt"]
+        }
+      }
+    }
+  }
+}
